@@ -7,4 +7,4 @@ greet project è un applicazione che permette di salutare semplicemente cambiand
 funziona solo con una versione di php maggiore di php5
 
 ## funzionamento
-mettendo nel terminale il comando *php greet.php* avremo come risultato le parole *ciao, mondo* 
+mettendo nel terminale il comando *php greet.php* avremo come risultato le parole *CIAO, mondo* 
